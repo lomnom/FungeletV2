@@ -12,7 +12,7 @@
 
 ## Importing structure
 - Do @use '[module]' as * in [module].sass
-- Do @use 'common' in others.
+- Do @use '[module]' in others.
 - main.sass imports all other [module].sass
 - [module].sass imports [module].[part].sass.
 - Only sass files in the module can import [module].[part].sass.
